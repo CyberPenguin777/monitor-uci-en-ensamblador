@@ -51,7 +51,7 @@ fin_eval:
 EvaluarEstado ENDP
 
 ; Procedimiento: DibujarCorazon
-; Dibuja el corazón ♥ (ASCII 3) animado, parpadeando y con color variable según el estado
+; Dibuja el corazón (ASCII 3) animado, parpadeando y con color variable según el estado
 DibujarCorazon PROC
     push eax
     push ebx
@@ -93,7 +93,7 @@ cor_print:
     movzx eax, bl
     call SetTextColor
     
-    mov al, 3           ; Código ASCII de '♥'
+    mov al, 3           ; Corazón en la página de códigos 437
     call WriteChar
     
     mov eax, 7          ; Restaurar a gris
